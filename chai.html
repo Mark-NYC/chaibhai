@@ -43,6 +43,11 @@
     .shop-item .shop-desc{color:var(--chb-ink-soft);font-size:.92rem;margin:0 0 10px}
     .shop-price{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;font-weight:800;color:var(--chb-ink);display:block;margin-bottom:12px}
     .shop-item .btn{width:100%;justify-content:center}
+    .shop-buy{display:grid;justify-items:center;gap:.5rem;margin:0}
+    .shop-buy-btn{width:100%;text-align:center;border:none;border-radius:.25rem;height:2.75rem;padding:0 2rem;font-weight:700;background:#FFD140;color:#000;font-family:"Helvetica Neue",Arial,sans-serif;font-size:1rem;cursor:pointer}
+    .shop-buy-btn:hover{background:#f2c230}
+    .shop-powered{font-size:.75rem;color:var(--chb-ink-soft)}
+    .shop-powered img{height:.875rem;vertical-align:middle}
     .shop-loading{color:var(--chb-ink-soft);font-size:.92rem;padding:24px 0;text-align:center}
     .shop-footnote{color:var(--chb-ink-soft);font-size:.92rem;margin-top:22px;text-align:center}
   </style>
@@ -130,11 +135,45 @@
         <div class="section-intro">
           <p class="eyebrow">Take Jim's chai home</p>
           <h2>Shop Chai Bhai.</h2>
-          <p class="lead">Fresh chai in glass containers, or tea bags to brew yourself. Pay securely with PayPal, Venmo or card.</p>
+          <p class="lead">Fresh chai in glass containers, or tea bags to brew yourself. Pay securely with PayPal or any card.</p>
         </div>
 
-        <div class="shop-grid" id="shop-products"></div>
-        <p class="shop-footnote">Checkout is handled securely by PayPal: pay with PayPal, Venmo, or any debit or credit card. Questions? Email <a href="mailto:info@chaibhai.net">info@chaibhai.net</a>.</p>
+        <div class="shop-grid" id="shop-products">
+          <article class="shop-item">
+            <div class="shop-img"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="15" y="10" width="18" height="5" rx="1.5"/><path d="M16 15h16v22a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4Z"/><path d="M17 25h14"/></svg></div>
+            <h3>4 oz Chai – Glass Container</h3>
+            <p class="shop-desc">Jim's loose leaf masala chai in a 4 oz glass jar.</p>
+            <span class="shop-price">$15</span>
+            <form class="shop-buy" action="https://www.paypal.com/ncp/payment/586FWXUM3K9AL" method="post" target="_blank">
+              <input class="shop-buy-btn" type="submit" value="Buy Now" aria-label="Buy 4 oz Chai – Glass Container with PayPal">
+              <img src="https://www.paypalobjects.com/images/Debit_Credit_APM.svg" alt="Accepted cards">
+              <span class="shop-powered">Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="PayPal"></span>
+            </form>
+          </article>
+          <article class="shop-item">
+            <div class="shop-img"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="4" width="24" height="6" rx="1.5"/><path d="M13 10h22v30a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4Z"/><path d="M14 20h20"/></svg></div>
+            <h3>8 oz Chai – Glass Container</h3>
+            <p class="shop-desc">Jim's loose leaf masala chai in an 8 oz glass jar.</p>
+            <span class="shop-price">$25</span>
+            <form class="shop-buy" action="https://www.paypal.com/ncp/payment/GQ3A8UXNG6KD2" method="post" target="_blank">
+              <input class="shop-buy-btn" type="submit" value="Buy Now" aria-label="Buy 8 oz Chai – Glass Container with PayPal">
+              <img src="https://www.paypalobjects.com/images/Debit_Credit_APM.svg" alt="Accepted cards">
+              <span class="shop-powered">Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="PayPal"></span>
+            </form>
+          </article>
+          <article class="shop-item">
+            <div class="shop-img"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="3" width="12" height="7" rx="1.5"/><path d="M24 10v6"/><path d="M14 20l10-4 10 4v20a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4Z"/><circle cx="24" cy="30" r="4"/></svg></div>
+            <h3>Chai Tea Bags – 10 Pack</h3>
+            <p class="shop-desc">Ten masala chai tea bags to brew at home.</p>
+            <span class="shop-price">$10</span>
+            <form class="shop-buy" action="https://www.paypal.com/ncp/payment/VJN9EN5Z6S47E" method="post" target="_blank">
+              <input class="shop-buy-btn" type="submit" value="Buy Now" aria-label="Buy Chai Tea Bags – 10 Pack with PayPal">
+              <img src="https://www.paypalobjects.com/images/Debit_Credit_APM.svg" alt="Accepted cards">
+              <span class="shop-powered">Powered by <img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-wordmark-color.svg" alt="PayPal"></span>
+            </form>
+          </article>
+        </div>
+        <p class="shop-footnote">Checkout is handled securely by PayPal: pay with PayPal or any debit or credit card. Questions? Email <a href="mailto:info@chaibhai.net">info@chaibhai.net</a>.</p>
       </div>
     </section>
 
@@ -324,54 +363,5 @@
     <a class="btn" href="https://share.google/KQzzjGNJZ3UmKCYJe" target="_blank" rel="noopener noreferrer">Review</a>
   </div>
 
-  <script src="https://www.paypal.com/sdk/js?client-id=BAAHXDGm9aqIdLeMB8Y0POfjoVDWPDaVeWP2S9ajzINa1kQJqQ3f33wAo-fDNjsE3svdmIvlVh3vn0ZKPg&components=hosted-buttons&enable-funding=venmo&currency=USD"></script>
-  <script>
-  /* ================= CHAI BHAI SHOP ================= */
-  // Each product uses a PayPal "Pay Now" hosted button (made in PayPal > Pay & get paid > PayPal buttons).
-  // To turn on a product, paste its hostedButtonId below. Products without an ID show an "Email to order" button.
-  const SHOP_PRODUCTS = [
-    { name:"4 oz Chai – Glass Container", price:"$15", desc:"Jim's loose leaf masala chai in a 4 oz glass jar.", hostedButtonId:"586FWXUM3K9AL", icon:"jarSmall" },
-    { name:"8 oz Chai – Glass Container", price:"$25", desc:"Jim's loose leaf masala chai in an 8 oz glass jar.", hostedButtonId:"GQ3A8UXNG6KD2", icon:"jarLarge" },
-    { name:"Chai Tea Bags – 10 Pack",     price:"$10", desc:"Ten chai tea bags to brew at home.",                hostedButtonId:"VJN9EN5Z6S47E", icon:"teabag" }
-  ];
-  /* ================================================== */
-
-  (function(){
-    const ICONS = {
-      jarSmall:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="15" y="10" width="18" height="5" rx="1.5"/><path d="M16 15h16v22a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4Z"/><path d="M17 25h14"/></svg>',
-      jarLarge:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="4" width="24" height="6" rx="1.5"/><path d="M13 10h22v30a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4Z"/><path d="M14 20h20"/></svg>',
-      teabag:'<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="3" width="12" height="7" rx="1.5"/><path d="M24 10v6"/><path d="M14 20l10-4 10 4v20a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4Z"/><circle cx="24" cy="30" r="4"/></svg>'
-    };
-    const grid = document.getElementById("shop-products");
-
-    SHOP_PRODUCTS.forEach(p => {
-      const card = document.createElement("article");
-      card.className = "shop-item";
-      if (p.hostedButtonId) {
-        // PayPal draws the photo, name, price and PayPal / Venmo / card buttons
-        const id = "paypal-container-" + p.hostedButtonId;
-        card.innerHTML = '<div id="'+id+'"><p class="shop-loading">Loading checkout…</p></div>';
-        grid.appendChild(card);
-        if (window.paypal && paypal.HostedButtons) {
-          paypal.HostedButtons({ hostedButtonId: p.hostedButtonId }).render("#"+id)
-            .catch(() => { document.getElementById(id).innerHTML = fallback(p); });
-        } else {
-          document.getElementById(id).innerHTML = fallback(p);
-        }
-      } else {
-        card.innerHTML = fallback(p);
-        grid.appendChild(card);
-      }
-    });
-
-    function fallback(p){
-      const subject = encodeURIComponent("Order: " + p.name);
-      return '<div class="shop-img">'+ICONS[p.icon]+'</div>'+
-        '<h3>'+p.name+'</h3><p class="shop-desc">'+p.desc+'</p>'+
-        '<span class="shop-price">'+p.price+'</span>'+
-        '<a class="btn" href="mailto:info@chaibhai.net?subject='+subject+'">Email to order</a>';
-    }
-  })();
-  </script>
 </body>
 </html>
